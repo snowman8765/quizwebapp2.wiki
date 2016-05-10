@@ -1,5 +1,5 @@
 ### [Home](https://github.com/snowman8765/quizwebapp/wiki/)
 
-* [実装予定の機能に関するメモ](https://github.com/snowman8765/quizwebapp/wiki/%E5%AE%9F%E8%A3%85%E4%BA%88%E5%AE%9A%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%83%A1%E3%83%A2)
-* [デモ](https://github.com/snowman8765/quizwebapp/wiki/%E3%83%87%E3%83%A2)
+* [実装予定の機能に関するメモ]
+* [デモ](https://github.com/snowman8765/quizwebapp/wiki/%E3%83%87%E3%83%A2)(https://github.com/snowman8765/quizwebapp/wiki/%E5%AE%9F%E8%A3%85%E4%BA%88%E5%AE%9A%E3%81%AE%E6%A9%9F%E8%83%BD%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%83%A1%E3%83%A2)
 * 
