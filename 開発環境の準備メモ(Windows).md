@@ -7,9 +7,9 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 0. [node.jsのインストール][node]
 0. [npmのインストール][npm]
 
-[git]: https://github.com/snowman8765/quizwebapp/wiki/#nodejs%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
-[node]: 
-[npm]: 
+[git]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2%28Windows%29/_edit#git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
+[node]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2%28Windows%29/_edit#nodejs%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
+[npm]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2%28Windows%29/_edit#npm%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
 
 ## gitのインストール
 0. zzz
