@@ -43,9 +43,30 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 参考：[node.jsとnpmをポータブルで使う（Windows版）][node.1]
 
 ## npmのインストール
-0. zzz
-0. zzz
+0. gitをインストールしておく。
 
+0. node.jsをインストールしたフォルダに移動し、「node_modules」というフォルダを作成する。
+  ~~~sh
+  cd node\4.4.4
+  mkdir node_modules
+  cd node_modules
+  ~~~
+
+0. 以下のコマンドを実行してGITHUBからnpmを取得する。
+  ~~~sh
+  git clone https://github.com/isaacs/npm.git
+  ~~~
+
+0. 「npm」フォルダに移動し、以下のコマンドを実行する。(不要かもしれない)
+  ~~~sh
+  cd npm
+  git submodule update --init --recursive
+  ~~~
+
+0. 以下のコマンドを実行して、インストールする。
+  ~~~sh
+  node cli.js install -gf
+  ~~~
 
 ## 参考一覧
 + [node.jsとnpmをポータブルで使う（Windows版）][node.1]
