@@ -14,6 +14,8 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 [npm]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2(Windows)#npm%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
 
 ## curlのインストール
+> 2016年5月15日：新規作成
+
 0. 公式サイトからcurlのwindows版をダウンロードする。
 
 0. SSLが含まれていれば今回は良さそうなので、とりあえず「Download RTMP, SSH2, SSL, SSPI Version」をダウンロードする。  
@@ -26,6 +28,8 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 参考：[curlの公式サイト][curl.1]
 
 ## gitのインストール
+> 2016年5月15日：新規作成
+
 0. 公式サイトから「PortableGit-2.8.2-32-bit.7z.exe」をダウンロード。  
 (https://git-scm.com/download/win を開くとインストーラのダウンロードが始まるが停止して、画面内にある「32-bit Git for Windows Portable.」を選択する。)
 
@@ -34,6 +38,8 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 参考：[gitの公式サイト][git.1]
 
 ## node.jsのインストール
+> 2016年5月15日：新規作成
+
 0. 公式サイトよりEXEファイルをダウンロードする。
 
 0. 任意のフォルダに保存する。今回は「W:\node\4.4.4」に保存。
@@ -63,6 +69,7 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 参考：[node.jsとnpmをポータブルで使う（Windows版）][node.1]
 
 ## npmのインストール
+> 2016年5月15日：新規作成
 
 0. curlとgitを予めインストールしておく。
 
@@ -78,7 +85,7 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 
 0. 「git-bash.exe」の端末を閉じて、コマンドプロンプトの方でnpmのバージョンを確認する。
   ~~~sh
-  W:\node\4.4.4>npm -v
+  W:\node>npm -v
   3.9.0
   ~~~
 
