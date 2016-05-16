@@ -7,11 +7,13 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 0. [gitのインストール][git]
 0. [node.jsのインストール][node]
 0. [npmのインストール][npm]
+0. [nodeで利用するツールなど][node.tool]
 
-[curl]: aa
+[curl]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2(Windows)#curl%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
 [git]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2(Windows)#git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
 [node]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2(Windows)#nodejs%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
 [npm]: https://github.com/snowman8765/quizwebapp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99%E3%83%A1%E3%83%A2(Windows)#npm%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
+[node.tool]: aaa
 
 ## curlのインストール
 > 2016年5月15日：新規作成
@@ -121,6 +123,25 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
   ~~~
 
 0. 上記のコマンド後、エラーが発生。いろいろと試してみたが、全然インストールできなかった。
+
+## nodeで利用するツールなど
+> 2016年5月16日：新規作成
+
++ ionicおよびcordova
+  ~~~sh
+  `npm install -g cordova ionic`
+  ~~~
+
++ npm-check-updates
+  ~~~sh
+  `npm install -g npm-check-updates`
+  ~~~
+
++ npm-check-updates
+  ~~~sh
+  `npm install -g bower`
+  ~~~
+
 
 ## 参考一覧
 + [curlの公式サイト][curl.1]
