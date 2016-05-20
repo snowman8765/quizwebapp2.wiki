@@ -130,17 +130,17 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 
 + ionicおよびcordova
   ~~~sh
-  `npm install -g cordova ionic`
+  npm install -g cordova ionic
   ~~~
 
 + npm-check-updates
   ~~~sh
-  `npm install -g npm-check-updates`
+  npm install -g npm-check-updates
   ~~~
 
 + npm-check-updates
   ~~~sh
-  `npm install -g bower`
+  npm install -g bower
   ~~~
 
 
