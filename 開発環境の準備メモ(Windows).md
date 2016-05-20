@@ -68,7 +68,8 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 
 0. 以上です。
 
-参考：[node.jsとnpmをポータブルで使う（Windows版）][node.1]
+参考：[node.jsとnpmをポータブルで使う（Windows版）][node.1]  
+参考：[node.jsの公式サイト][node.0]
 
 ## npmのインストール
 > 2016年5月15日：新規作成
@@ -152,6 +153,9 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
 
 + [node.jsとnpmをポータブルで使う（Windows版）][node.1]
 [node.1]: https://webgoto.net/239/
+
++ [node.jsの公式サイト][node.0]
+[node.0]: https://nodejs.org/
 
 + [[node.js]windows環境にnpmをインストール][npm.1]
 [npm.1]: http://ccraft.jp/node-jswindows%E7%92%B0%E5%A2%83%E3%81%ABnpm%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB.html
