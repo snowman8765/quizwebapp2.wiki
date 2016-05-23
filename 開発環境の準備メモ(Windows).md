@@ -138,7 +138,7 @@ node.jsとnpmをインストーラを使わずに、ポータブルにインス�
   npm install -g npm-check-updates
   ~~~
 
-+ npm-check-updates
++ bower
   ~~~sh
   npm install -g bower
   ~~~
