@@ -1,6 +1,9 @@
 # プロジェクト更新履歴:Log
++ 2016年5月26日
+  + 簡易チャット機能やメッセージ機能(socket.ioを利用)を追加しました。
+  + ログインできない不具合の修正。
 + 2016年5月24日
-    + [v0.0.5](https://github.com/snowman8765/quizwebapp/releases/tag/v0.0.5)のソースコードを公開
+  + [v0.0.5](https://github.com/snowman8765/quizwebapp/releases/tag/v0.0.5)のソースコードを公開
 + 2016年5月23日
   + 表示関連をAngularJSを利用するように修正。
 + 2016年5月20日
