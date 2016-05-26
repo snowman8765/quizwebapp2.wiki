@@ -4,7 +4,7 @@
 ### 開発メモ
 * [実装予定の機能に関するメモ][project.memo]
 * [開発環境の準備メモ(Windows)][dev.memo.win]
-* [開発時のトラブルメモ]
+* [開発時のトラブルメモ][trouble.memo]
 * [やるべきこと:ToDo][todo]
 
 ### 更新履歴
