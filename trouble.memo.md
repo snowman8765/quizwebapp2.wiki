@@ -1,3 +1,38 @@
+## HerokuでdevDependenciesのパッケージがインストール出来ない
+> 2016年5月26日：新規作成
+
+このためにgulpなどを利用してJavascriptの圧縮ファイルなどが作成できない問題が発生しました。
+~~~sh
+$ heroku run bash
+~ $ gulp
+bash: gulp: command not found
+~~~
+
+しかし、調べてみるとHerokuの設定を変更すればdevDependenciesも利用可能にできるようです。
+~~~sh
+$ heroku config:set NPM_CONFIG_PRODUCTION=false
+$ heroku run bash
+~ $ npm install --save-dev
+省略
+~ $ gulp
+[02:32:44] Using gulpfile ~/gulpfile.js
+[02:32:44] Starting 'default'...
+省略
+[02:32:45] Finished 'default' after 790 ms
+~ $ exit
+~~~
+上記でgulpを利用できるようにしたあと、package.jsonの一部を修正してからpushすればHeroku上でgulpが実行されました。
+~~~json
+  "scripts": {
+    "postinstall" : "gulp min",
+    "start": "node ./bin/www"
+  },
+~~~
+
+ただ注意書きにもありますが、Herokuではこれはあまりよく内容で、dependenciesに記述してほしいようですね。
+
+参考：[Heroku Dev Center](https://devcenter.heroku.com/articles/nodejs-support)
+
 ## AngularJSでログイン情報を送れない
 > 2016年5月24日：新規作成
 
