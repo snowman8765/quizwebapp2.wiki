@@ -17,7 +17,10 @@
 
 ---
 ## 試してみる:Play
-機能は未実装。 (2016年5月10日の時点)  
+現在テストプレイ中です。多くの機能は未実装です。  
+2016年5月26日の時点の実装済み機能
+  - ユーザ登録、ログイン、ログアウト
+
 https://quizwebapp2.herokuapp.com/
 
 ---
@@ -31,21 +34,21 @@ https://quizwebapp2.herokuapp.com/
 
 ---
 ## 開発について:Environment
-+ 開発環境は[Cloud9][1]を利用しています。
-+ ソースコードの管理は[GitHub][8]を利用しています。
-+ 実行環境は[Heroku][7]を利用します。
-+ 開発は[ionic][2]([node.js][3])をベースに行う予定です。
++ 開発環境は[Visual Studio Code][vsc.0]を利用しています。
++ ソースコードの管理は[GitHub][github.0]を利用しています。
++ 実行環境は[Heroku][heroku.0]を利用します。
++ 開発は[Express][express.0]([Node.js][nodejs.0])を利用しています。
 + 学習以外の部分はHTMLベース、学習(クイズ)部分はJavascriptベースの予定です。
-  + HTMLの表示関連には[angular.js][4]を利用する予定です。([ionic][2]を利用するため)
-  + クイズの描画には[phina.js][5]を利用する予定です。
-+ スマホアプリへの変換は[Cordova][6]を利用する予定です。
+  + HTMLの表示関連には[AngularJS][angular.0]を利用しています。
+  + クイズの描画には[phina.js][phinajs.0]を利用する予定です。
++ スマホアプリへの変換は[Cordova][cordova.0]を利用する予定です。
 
 ---
 ## やるべきこと:ToDo
-詳細は[Wiki][10]を御覧ください。
+詳細は[Wiki][wiki.0]を御覧ください。
 + ~~実行環境の準備~~(2016年5月10日完了)
 + 開発環境に関する学習。(随時)
-  + ionicおよびAngularJSについて
+  + ExpressおよびAngularJSについて
   + Gitについて
 + 実装する機能
   + ユーザ管理
@@ -56,17 +59,19 @@ https://quizwebapp2.herokuapp.com/
 
 ---
 ## 以前作成したクイズアプリ:Old Version
-[オンライン勉強会-ON会-][100]
+[オンライン勉強会-ON会-][onkai.0]
 
-[1]: https://c9.io/ "Cloud9"
-[2]: http://ionicframework.com/ "Ionic"
-[3]: http://nodejs.jp/ "Node.js 日本ユーザグループ"
-[4]: https://angularjs.org/ "AngularJS"
-[5]: https://github.com/phi-jp/phina.js "phi-jp/phina.js"
-[6]: https://cordova.apache.org/ "Apache Cordova"
-[7]: https://www.heroku.com/home "Heroku"
-[8]: https://github.com "GitHub"
+[cloud9.0]: https://c9.io/ "Cloud9"
+[ionic.0]: http://ionicframework.com/ "Ionic"
+[nodejs.0]: http://nodejs.jp/ "Node.js 日本ユーザグループ"
+[angular.0]: https://angularjs.org/ "AngularJS"
+[phinajs.0]: https://github.com/phi-jp/phina.js "phi-jp/phina.js"
+[cordova.0]: https://cordova.apache.org/ "Apache Cordova"
+[heroku.0]: https://www.heroku.com/home "Heroku"
+[github.0]: https://github.com "GitHub"
+[vsc.0]: https://www.visualstudio.com/ja-jp/products/code-vs.aspx
+[express.0]: http://expressjs.com/ja/ "Express - Node.js Web アプリケーション・フレームワーク"
 
-[10]: https://github.com/snowman8765/quizwebapp/wiki "quizwebapp wiki"
+[wiki.0]: https://github.com/snowman8765/quizwebapp/wiki "quizwebapp wiki"
 
-[100]: http://snowman8765.sakura.ne.jp/onkai/ "オンライン勉強会-ON会-"
+[onkai.0]: http://snowman8765.sakura.ne.jp/onkai/ "オンライン勉強会-ON会-"

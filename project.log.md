@@ -1,0 +1,20 @@
+# プロジェクト更新履歴:Log
++ 2016年5月24日
+    + [v0.0.5](https://github.com/snowman8765/quizwebapp/releases/tag/v0.0.5)のソースコードを公開
++ 2016年5月23日
+  + 表示関連をAngularJSを利用するように修正。
++ 2016年5月20日
+  + Expressをベースに作り直し。
++ 2016年5月12日
+  + プロジェクトを作り直し。
+    + `ionic start webquizapp2 tabs`を実行
+    + tabsプロジェクトをベースに11日までの状況に戻す
+    + [v0.0.2](https://github.com/snowman8765/quizwebapp/releases/tag/v0.0.2)のソースコードを公開
++ 2016年5月11日
+  + README.mdおよびWikiのトップページの修正
++ 2016年5月10日
+  + Wikiを作成し、開発メモの内容をWikiに移動
+  + 実行環境(Heroku)の構築
++ 2016年5月09日
+  + サンプルサイトの作成
+  + README.mdの新規作成
