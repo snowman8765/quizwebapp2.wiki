@@ -48,6 +48,7 @@ app.get('path_to_somewhere', function(req, res) { // (6)
     :
 });
 ~~~
+おおよそ、ルーティングの設定はエラーハンドラーの設定の前辺りに記述するのが良さそうです。たぶん。
 
 ちなみに、Express5ではapp.routerが復活するようですが、Express3とは異なり単なる参照になるようです。
 
