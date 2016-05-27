@@ -1,3 +1,60 @@
+## Expressでapp.jsに記述する順序に注意
+> 2016年5月27日：新規追加
+
+ルーティングの設定やミドルウエアの設定はapp.jsに記述された順番に適用されるようで、これらには注意しなくてはいけない。
+とくにルーティングとミドルウエアの設定が混在した時には問題が発生しやすい。
+~~~js
+// (1)〜(6)の順序で実行される
+
+// 最初のルーティング設定
+// この位置にルーティングミドルウエアが入る
+app.get('path_to_somewhere', function(req, res) { // (1)
+    :
+});
+app.get('path_to_somewhere', function(req, res) { // (2)
+    :
+});
+
+app.use(someMiddleware); // (5)
+app.use(otherMiddleware); // (6)
+
+app.get('path_to_somewhere', function(req, res) { // (3)
+    :
+});
+app.get('path_to_somewhere', function(req, res) { // (4)
+    :
+});
+~~~
+上記の対策としてExpress3ではapp.routerが利用できましたが、Express4では削除され使うことができません。
+そのため、app.jsには正しい順序に気をつけて記述する必要があります。
+~~~js
+// (1)〜(6)の順序で実行される
+
+app.use(someMiddleware); // (1)
+app.use(otherMiddleware); // (2)
+
+// 最初のルーティング設定
+// この位置にルーティングミドルウエアが入る
+app.get('path_to_somewhere', function(req, res) { // (3)
+    :
+});
+app.get('path_to_somewhere', function(req, res) { // (4)
+    :
+});
+app.get('path_to_somewhere', function(req, res) { // (5)
+    :
+});
+app.get('path_to_somewhere', function(req, res) { // (6)
+    :
+});
+~~~
+
+ちなみに、Express5ではapp.routerが復活するようですが、Express3とは異なり単なる参照になるようです。
+
+参考：[逆引きメモ：expressの使い方](http://qiita.com/morou/items/06cbe49f64d56d31b793)  
+参考：[Express 4 への移行](http://expressjs.com/ja/guide/migrating-4.html)  
+参考：[Express 5 への移行](http://expressjs.com/ja/guide/migrating-5.html)
+
 ## HerokuでdevDependenciesのパッケージがインストール出来ない
 > 2016年5月26日：新規作成
 
